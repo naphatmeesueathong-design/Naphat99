@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="about.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+    <div class="logo">ณภัทร</div>
+    <div class="menu">
+        <a href="index.html" target="_blank" >หน้าเเรก</a>
+        <a href="#services" >บริการ</a>
+        <a href=""  >ติดต่อฉัน</a>
+    </div>
+    </nav>
+    <div class="Gif">
+    <h1>
+        Hello 
+    </h1>
+
+    <h4 id="typing"></h4>
+    <script>
+      const text = "สวัสดีครับผม ชื่อ ด.ช ณภัทร มีเสือทอง อายุ 14 พึ่งฝึกหัดเขียน html,css ครับ  ";
+  
+      const typingElement = document.getElementById("typing");
+
+      let index = 0;
+      
+      function typetext() {
+        if(index< text.length) {
+    typingElement.innerHTML += text.charAt(index);
+    index++;
+    setTimeout(typetext,50);
+
+    
+      }
+    }
+
+        typetext();
+        </script>
+        
+        <img src="https://media0.giphy.com/media/v1.Y2lkPTZjMDliOTUyd3g3aDg3ejdicjJ5OGMwbWt6bTRxcTljNXY5ZTg4dGRreXZubGIweiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/bGgsc5mWoryfgKBx1u/giphy.gif" alt="gif" width="300">
+    
+        </div>
+
+</body>
+</html>
